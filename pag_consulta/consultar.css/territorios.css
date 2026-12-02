@@ -1,0 +1,34 @@
+.subfiltros-territoriais {
+    display: grid;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.subfiltros-territoriais[hidden] {
+    display: none;
+}
+
+.grupo-subfiltro {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.grupo-subfiltro label {
+    font-weight: 600;
+}
+
+.grupo-subfiltro select {
+    width: 100%;
+}
+
+.aviso-territorial {
+    margin: 4px 0;
+    color: #a33;
+    font-size: 0.9rem;
+}
+
+.botao-consultar:hover {
+    transform: none;
+
+}

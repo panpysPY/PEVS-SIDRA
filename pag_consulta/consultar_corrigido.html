@@ -7,6 +7,7 @@
     <title>Consulta PEVS</title>
 
     <link rel="stylesheet" href="./consultar.css/main.css">
+    <link rel="stylesheet" href="territorio.css">
 
 </head>
 <!-- estrutura básica de toda página -->
@@ -315,16 +316,18 @@
                 <option>1986</option>
             </select>
 
-            <label for="territorio">Nível territorial</label>
-            <select id="territorio" name="territorio">
-                <option value="">Selecione o nível territorial</option>
-                <option value="BR">Brasil (BR)</option>
-                <option value="GR">Grande Região (GR)</option>
-                <option value="UF">Unidade da Federação (UF)</option>
-                <option value="ME">Mesorregião Geográfica (ME)</option>
-                <option value="MI">Microrregião Geográfica (MI)</option>
-                <option value="MU">Município (MU)</option>
-            </select>
+            <label for="territorio-1">Nível territorial</label>
+<select id="territorio-1" name="territorio" class="seletor-territorio">
+    <option value="">Selecione o nível territorial</option>
+    <option value="BR">Brasil (BR)</option>
+    <option value="GR">Grande Região (GR)</option>
+    <option value="UF">Unidade da Federação (UF)</option>
+    <option value="ME">Mesorregião Geográfica (ME)</option>
+    <option value="MI">Microrregião Geográfica (MI)</option>
+    <option value="MU">Município (MU)</option>
+</select>
+
+<div class="subfiltros-territoriais" id="subfiltros-territorio-1" hidden></div>
 
             <label for="variavel">Variável</label>
             <select id="variavel" name="variavel">
@@ -478,16 +481,18 @@
 
 
 
-            <label for="territorio">Nível territorial</label>
-            <select id="territorio" name="territorio">
-                <option value="">Selecione o nível territorial</option>
-                <option value="BR">Brasil (BR)</option>
-                <option value="GR">Grande Região (GR)</option>
-                <option value="UF">Unidade da Federação (UF)</option>
-                <option value="ME">Mesorregião Geográfica (ME)</option>
-                <option value="MI">Microrregião Geográfica (MI)</option>
-                <option value="MU">Município (MU)</option>
-            </select>
+            <label for="territorio-2">Nível territorial</label>
+<select id="territorio-2" name="territorio" class="seletor-territorio">
+    <option value="">Selecione o nível territorial</option>
+    <option value="BR">Brasil (BR)</option>
+    <option value="GR">Grande Região (GR)</option>
+    <option value="UF">Unidade da Federação (UF)</option>
+    <option value="ME">Mesorregião Geográfica (ME)</option>
+    <option value="MI">Microrregião Geográfica (MI)</option>
+    <option value="MU">Município (MU)</option>
+</select>
+
+<div class="subfiltros-territoriais" id="subfiltros-territorio-2" hidden></div>
 
             <label for="variavel">Variável</label>
             <select id="variavel" name="variavel">
@@ -544,16 +549,18 @@
                 <option>2013</option>
             </select>
 
-            <label for="territorio">Nível territorial</label>
-            <select id="territorio" name="territorio">
-                <option value="">Selecione o nível territorial</option>
-                <option value="BR">Brasil (BR)</option>
-                <option value="GR">Grande Região (GR)</option>
-                <option value="UF">Unidade da Federação (UF)</option>
-                <option value="ME">Mesorregião Geográfica (ME)</option>
-                <option value="MI">Microrregião Geográfica (MI)</option>
-                <option value="MU">Município (MU)</option>
-            </select>
+            <label for="territorio-3">Nível territorial</label>
+<select id="territorio-3" name="territorio" class="seletor-territorio">
+    <option value="">Selecione o nível territorial</option>
+    <option value="BR">Brasil (BR)</option>
+    <option value="GR">Grande Região (GR)</option>
+    <option value="UF">Unidade da Federação (UF)</option>
+    <option value="ME">Mesorregião Geográfica (ME)</option>
+    <option value="MI">Microrregião Geográfica (MI)</option>
+    <option value="MU">Município (MU)</option>
+</select>
+
+<div class="subfiltros-territoriais" id="subfiltros-territorio-3" hidden></div>
 
             <label for="variavel">Variável</label>
             <select id="variavel" name="variavel">
@@ -569,6 +576,7 @@
 <!-- área de infomação sobre cada tabela e seus respectivos filtros-->
 
 
+<!-- seção que exibirá os resultados-->
 <section class="secao-resultados" id="resultados-pevs">
 
     <div class="resultados-cabecalho">
@@ -705,9 +713,10 @@
 
 
 
-<!-- SEÇÃO COM OS JAVA SCRIPTS-->
+<!-- link dos JAVA SCRIPTS-->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="consultar.js"></script>
+<script src="territorios.js"></script>
 <script src="graficos.js"></script>
 
     
