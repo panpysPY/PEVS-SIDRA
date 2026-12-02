@@ -1,0 +1,189 @@
+﻿Diagnose log at 2026-11-09T22:47:46Z
+
+AppPath: C:\Program Files\Git\ucrt64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\ucrt64\bin\
+Version: 2.9.1+6760f0ef069c994aa2bb1d703fb374986ee82a3e
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+SESSIONNAME=Console
+ProgramFiles(x86)=C:\Program Files (x86)
+MSYSTEM=UCRT64
+ProgramW6432=C:\Program Files
+PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+TMP=C:\Users\andre\AppData\Local\Temp
+PROCESSOR_ARCHITECTURE=AMD64
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\andre\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass-main.js
+Path=C:/Program Files/Git/ucrt64/libexec/git-core;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Users\andre\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\andre\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\andre\AppData\Local\Programs\Python\Python314\;C:\Users\andre\.local\bin;C:\Users\andre\AppData\Local\Microsoft\WindowsApps;C:\Users\andre\AppData\Local\Python\bin;C:\Users\andre\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\andre\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\andre\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\andre\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-ac74d716d7-sock
+PROCESSOR_REVISION=a000
+TEMP=C:\Users\andre\AppData\Local\Temp
+USERPROFILE=C:\Users\andre
+LOGONSERVER=\\PAMPAM_
+TERM=xterm-256color
+USERNAME=andre
+SystemRoot=C:\WINDOWS
+EFC_14428_4126798990=1
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_2296_KRTJZEXMBQDMSHKM
+GIT_EXEC_PATH=C:/Program Files/Git/ucrt64/libexec/git-core
+PLINK_PROTOCOL=ssh
+OneDrive=C:\Users\andre\OneDrive
+USERDOMAIN_ROAMINGPROFILE=PAMPAM_
+VSCODE_NONCE=f0781137-a040-4c46-81dc-2b6c49db0d24
+CommonProgramFiles=C:\Program Files\Common Files
+VSCODE_INJECTION=1
+PYTHON_BASIC_REPL=1
+ProgramData=C:\ProgramData
+LANG=en_US.UTF-8
+GIT_ASKPASS=c:\Users\andre\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass.sh
+HOMEPATH=\Users\andre
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+OneDriveConsumer=C:\Users\andre\OneDrive
+COMPUTERNAME=PAMPAM_
+PYTHONSTARTUP=c:\Users\andre\AppData\Roaming\Code\User\workspaceStorage\b494c052317bec094728b3ee8047c94f\ms-python.python\pythonrc.py
+ALLUSERSPROFILE=C:\ProgramData
+CommonProgramW6432=C:\Program Files\Common Files
+COPILOT_DEBUG_NONCE=cbb3826849758567b238d321fb9bdc0b
+VSCODE_A11Y_MODE=0
+DriverData=C:\Windows\System32\Drivers\DriverData
+HOMEDRIVE=C:
+windir=C:\WINDOWS
+GIT_TRACE2_PARENT_SID=eb42c2a7-8421-4d10-81e7-d058b232d56f
+SystemDrive=C:
+NUMBER_OF_PROCESSORS=8
+OS=Windows_NT
+VBOX_HWVIRTEX_IGNORE_SVM_IN_USE=1
+ProgramFiles=C:\Program Files
+ComSpec=C:\WINDOWS\system32\cmd.exe
+VSCODE_STABLE=1
+EFC_14428_1592913036=1
+HOME=C:\Users\andre
+PSModulePath=C:\Users\andre\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+TMPDIR=C:\Users\andre\AppData\Local\Temp
+APPDATA=C:\Users\andre\AppData\Roaming
+USERDOMAIN=PAMPAM_
+PROCESSOR_LEVEL=23
+LOCALAPPDATA=C:\Users\andre\AppData\Local
+VSCODE_GIT_ASKPASS_NODE=C:\Users\andre\AppData\Local\Programs\Microsoft VS Code\Code.exe
+TERM_PROGRAM_VERSION=1.145.2
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+COLORTERM=truecolor
+PUBLIC=C:\Users\Public
+TERM_PROGRAM=vscode
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\andre\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\andre\AppData\Local\Temp\384840ac9ee74e2cc4327723'... OK
+Reading from temporary file 'C:\Users\andre\AppData\Local\Temp\384840ac9ee74e2cc4327723'... OK
+Deleting temporary file 'C:\Users\andre\AppData\Local\Temp\384840ac9ee74e2cc4327723'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\andre
+UserDataDirectoryPath: C:\Users\andre\.gcm
+GetCurrentDirectory(): C:\Users\andre\Desktop\PEVS
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com... OK
+Sending HEAD request to https://example.com... OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:60573/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.56.0.windows.4'
+Locating current repository...Git repository at 'C:/Users/andre/Desktop/PEVS/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/andre/.gitconfig	user.name=Andressa
+file:C:/Users/andre/.gitconfig	user.email=andressapam55@gmail.com
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/pampysPY/PEVS-SIDRA.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\andre\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\andre\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
