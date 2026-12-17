@@ -84,10 +84,21 @@
 /* ===== ORGANIZAÇÃO DOS GRÁFICOS ===== */
 
 .graficos-resultados {
-    display: grid;
-    grid-template-columns: minmax(0, 1.65fr) minmax(280px, 1fr);
-    gap: 22px;
+    display: flex;
     align-items: stretch;
+    justify-content: center;
+
+    width: 100%;
+    padding: 0 0px;
+    box-sizing: border-box;
+}
+
+.graficos-resultados > * {
+    width: 100% !important;
+    max-width: none !important;
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
 }
 
 .grafico-card,
@@ -119,7 +130,7 @@
     height: 45px;
     border-radius: 12px;
     background: var(--azul-claro);
-    color: var(--azul-escuro);
+    color: var(--branco);
     flex-shrink: 0;
 }
 

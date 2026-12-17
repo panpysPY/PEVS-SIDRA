@@ -1,3 +1,4 @@
+<!-- estrutura básica de toda página -->
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -12,6 +13,7 @@
 </head>
 <!-- estrutura básica de toda página -->
 
+<!-- introdução -->
 <header class="cabecalho">
     <img src="/assets/imagens/caatinga.jpg" alt="Silvicultura">
 
@@ -31,6 +33,7 @@
 <section class="divisao"></section>
 <!-- linha bonitinha para dividir as parada -->
 
+<!-- textinho--> 
 <section class="introducao-consulta">
     <h2>Selecione uma tabela para começar</h2>
 
@@ -39,324 +42,175 @@
         serão exibidos de acordo com a tabela selecionada.
     </p>
 </section>
-<!-- textinho-->
+<!-- textinho--> 
 
+<!-- SELECIONAR A TABELA QUE SERÁ CONSULTADA -->
 <section class="consulta-tabelas">
+
+    <div class="cabecalho-tabelas">
+        <p>Passe o mouse ou clique em um ícone para visualizar as informações.</p>
+    </div>
 
 <div class="tabelas-opcoes">
 
-    <div class="tabela-opcao ativa" data-tabela="1">
+    <!-- TABELA 1: EXTRATIVISMO -->
+    <div class="tabela-opcao"
+         data-tabela="1"
+         role="button"
+         tabindex="0"
+         aria-label="Tabela de extrativismo vegetal">
 
-        <div class="sobre-card-topo">
-            <div class="sobre-icone">
-                <span class="material-symbols-outlined">eco</span>
-            </div>
-
-            <span class="numero-tabela tabela-verde">
-                TABELA - EXTRATIVISMO
-            </span>
+        <div class="sobre-icone">
+            <span class="material-symbols-outlined">eco</span>
         </div>
 
-        <h3>Extrativismo vegetal</h3>
+        <span class="nome-opcao">Extrativismo</span>
 
-        <p class="descricao-tabela">
-            Quantidade produzida e valor da produção na extração
-            vegetal, por tipo de produto extrativo.
-        </p>
+        <div class="detalhes-tabela">
 
-        <div class="linha-divisoria"></div>
 
-        <div class="dados-tabela">
+            <p class="descricao-tabela">
+                Quantidade produzida e valor da produção na extração
+                vegetal, por tipo de produto extrativo.
+            </p>
 
-            <div class="dado">
-                <span class="material-symbols-outlined">calendar_month</span>
+            <div class="linha-divisoria"></div>
 
-                <div>
-                    <span class="dado-titulo">PERÍODO</span>
-                    <p>1986 a 2025</p>
+            <div class="dados-tabela">
+
+                <div class="dado">
+                    <span class="material-symbols-outlined">calendar_month</span>
+                    <div>
+                        <span class="dado-titulo">PERÍODO</span>
+                        <p>1986 a 2025</p>
+                    </div>
                 </div>
-            </div>
 
-            <div class="dado">
-                <span class="material-symbols-outlined">location_on</span>
-
-                <div>
-                    <span class="dado-titulo">TERRITÓRIO</span>
-                    <p>BR, GR, UF, ME, MI, MU</p>
+                <div class="dado">
+                    <span class="material-symbols-outlined">location_on</span>
+                    <div>
+                        <span class="dado-titulo">TERRITÓRIO</span>
+                        <p>BR, GR, UF, ME, MI, MU</p>
+                    </div>
                 </div>
-            </div>
 
+            </div>
         </div>
-
     </div>
 
 
-    <div class="tabela-opcao" data-tabela="2">
+    <!-- TABELA 2: SILVICULTURA -->
+    <div class="tabela-opcao"
+         data-tabela="2"
+         role="button"
+         tabindex="0"
+         aria-label="Tabela de silvicultura">
 
-        <div class="sobre-card-topo">
-            <div class="sobre-icone">
-                <span class="material-symbols-outlined">forest</span>
-            </div>
-
-            <span class="numero-tabela tabela-roxo">
-                TABELA - SILVICULTURA
-            </span>
+        <div class="sobre-icone">
+            <span class="material-symbols-outlined">forest</span>
         </div>
 
-        <h3>Silvicultura</h3>
+        <span class="nome-opcao">Silvicultura</span>
 
-        <p class="descricao-tabela">
-            Quantidade produzida e valor da produção na silvicultura,
-            por tipo de produto da silvicultura.
-        </p>
+        <div class="detalhes-tabela">
 
-        <div class="linha-divisoria"></div>
+            <p class="descricao-tabela">
+                Quantidade produzida e valor da produção na silvicultura,
+                por tipo de produto da silvicultura.
+            </p>
 
-        <div class="dados-tabela">
+            <div class="linha-divisoria"></div>
 
-            <div class="dado">
-                <span class="material-symbols-outlined">calendar_month</span>
+            <div class="dados-tabela">
 
-                <div>
-                    <span class="dado-titulo">PERÍODO</span>
-                    <p>1986 a 2025</p>
+                <div class="dado">
+                    <span class="material-symbols-outlined">calendar_month</span>
+                    <div>
+                        <span class="dado-titulo">PERÍODO</span>
+                        <p>1986 a 2025</p>
+                    </div>
                 </div>
-            </div>
 
-            <div class="dado">
-                <span class="material-symbols-outlined">location_on</span>
-
-                <div>
-                    <span class="dado-titulo">TERRITÓRIO</span>
-                    <p>BR, GR, UF, ME, MI, MU</p>
+                <div class="dado">
+                    <span class="material-symbols-outlined">location_on</span>
+                    <div>
+                        <span class="dado-titulo">TERRITÓRIO</span>
+                        <p>BR, GR, UF, ME, MI, MU</p>
+                    </div>
                 </div>
-            </div>
 
+            </div>
         </div>
-
     </div>
 
 
-    <div class="tabela-opcao" data-tabela="3">
+    <!-- TABELA 3: ÁREA DE SILVICULTURA -->
+    <div class="tabela-opcao"
+         data-tabela="3"
+         role="button"
+         tabindex="0"
+         aria-label="Tabela de área de silvicultura">
 
-        <div class="sobre-card-topo">
-            <div class="sobre-icone">
-                <span class="material-symbols-outlined">bar_chart</span>
-            </div>
-
-            <span class="numero-tabela tabela-azul">
-                TABELA - SILVICULTURA
-            </span>
+        <div class="sobre-icone">
+            <span class="material-symbols-outlined">bar_chart</span>
         </div>
 
-        <h3>Área de silvicultura</h3>
+        <span class="nome-opcao">Área da silvicultura</span>
 
-        <p class="descricao-tabela">
-            Área total existente em 31/12 dos efetivos da silvicultura,
-            por espécie florestal.
-        </p>
+        <div class="detalhes-tabela">
 
-        <div class="linha-divisoria"></div>
+            <p class="descricao-tabela">
+                Área total existente em 31/12 dos efetivos da silvicultura,
+                por espécie florestal.
+            </p>
 
-        <div class="dados-tabela">
+            <div class="linha-divisoria"></div>
 
-            <div class="dado">
-                <span class="material-symbols-outlined">calendar_month</span>
+            <div class="dados-tabela">
 
-                <div>
-                    <span class="dado-titulo">PERÍODO</span>
-                    <p>2013 a 2025</p>
+                <div class="dado">
+                    <span class="material-symbols-outlined">calendar_month</span>
+                    <div>
+                        <span class="dado-titulo">PERÍODO</span>
+                        <p>2013 a 2025</p>
+                    </div>
                 </div>
-            </div>
 
-            <div class="dado">
-                <span class="material-symbols-outlined">location_on</span>
-
-                <div>
-                    <span class="dado-titulo">TERRITÓRIO</span>
-                    <p>BR, GR, UF, ME, MI, MU</p>
+                <div class="dado">
+                    <span class="material-symbols-outlined">location_on</span>
+                    <div>
+                        <span class="dado-titulo">TERRITÓRIO</span>
+                        <p>BR, GR, UF, ME, MI, MU</p>
+                    </div>
                 </div>
-            </div>
 
+            </div>
         </div>
-
     </div>
 
 </div>
 
+</section>
+<!-- SELECIONAR A TABELA QUE SERÁ CONSULTADA -->
+
 <!-- ÁREA ONDE OS FILTROS APARECEM -->
+<div class="area-filtros">
 
-    <div class="area-filtros">
+    <!-- =====================================
+         TABELA 1 — EXTRATIVISMO VEGETAL
+    ====================================== -->
 
-        <div class="filtros tabela-filtros ativa" id="filtros-tabela-1">
+    <div class="filtros tabela-filtros ativa" id="filtros-tabela-1">
 
-            <h2>Filtros — Extrativismo vegetal</h2>
+        <h2>Filtros — Extrativismo vegetal</h2>
 
-            <label for="produto">Produto</label>
-            <select id="produto" name="produto">
-                    <option value="">Selecione o produto</option>
+        <div class="grade-filtros">
 
-                    <option value="1">1 - Alimentícios</option>
-                    <option value="1.1">1.1 - Açaí (fruto)</option>
-                    <option value="1.2">1.2 - Baru ou Cumaru (amêndoa)</option>
-                    <option value="1.3">1.3 - Buriti (fruto)</option>
-                    <option value="1.4">1.4 - Cajá (fruto)</option>
-                    <option value="1.5">1.5 - Castanha-de-caju</option>
-                    <option value="1.6">1.6 - Castanha-do-pará</option>
-                    <option value="1.7">1.7 - Cupuaçu (fruto)</option>
-                    <option value="1.8">1.8 - Erva-mate</option>
-                    <option value="1.9">1.9 - Juçara (fruto)</option>
-                    <option value="1.10">1.10 - Macaúba (fruto)</option>
-                    <option value="1.11">1.11 - Mangaba (fruto)</option>
-                    <option value="1.12">1.12 - Palmito</option>
-                    <option value="1.13">1.13 - Pequi (fruto)</option>
-                    <option value="1.14">1.14 - Pinhão</option>
-                    <option value="1.15">1.15 - Pupunha (fruto)</option>
-                    <option value="1.16">1.16 - Tucumã ou Tucum (fruto)</option>
-                    <option value="1.17">1.17 - Umbu (fruto)</option>
-                    <option value="1.18">1.18 - Outros</option>
+            <!-- PRODUTOS -->
+            <div class="campo-filtro campo-largo">
+                <label for="produto-1">Produtos do extrativismo</label>
 
-                    <option value="2">2 - Aromáticos, medicinais, tóxicos e corantes</option>
-                    <option value="2.1">2.1 - Ipecacuanha ou poaia (raiz)</option>
-                    <option value="2.2">2.2 - Jaborandi (folha)</option>
-                    <option value="2.3">2.3 - Urucum (semente)</option>
-                    <option value="2.4">2.4 - Outros</option>
-
-                    <option value="3">3 - Borrachas</option>
-                    <option value="3.1">3.1 - Caucho</option>
-                    <option value="3.2">3.2 - Hevea (látex coagulado)</option>
-                    <option value="3.3">3.3 - Hevea (látex líquido)</option>
-                    <option value="3.4">3.4 - Mangabeira</option>
-
-                    <option value="4">4 - Ceras</option>
-                    <option value="4.1">4.1 - Carnaúba (cera)</option>
-                    <option value="4.2">4.2 - Carnaúba (pó)</option>
-                    <option value="4.3">4.3 - Outras</option>
-
-                    <option value="5">5 - Fibras</option>
-                    <option value="5.1">5.1 - Buriti</option>
-                    <option value="5.2">5.2 - Carnaúba</option>
-                    <option value="5.3">5.3 - Piaçava</option>
-                    <option value="5.4">5.4 - Outras</option>
-
-                    <option value="6">6 - Gomas não elásticas</option>
-                    <option value="6.1">6.1 - Balata</option>
-                    <option value="6.2">6.2 - Maçaranduba</option>
-                    <option value="6.3">6.3 - Sorva</option>
-
-                    <option value="7.1">7.1 - Carvão vegetal</option>
-                    <option value="7.2">7.2 - Lenha</option>
-                    <option value="7.3">7.3 - Madeira em tora</option>
-
-                    <option value="8">8 - Oleaginosos</option>
-                    <option value="8.1">8.1 - Andiroba (amêndoa)</option>
-                    <option value="8.2">8.2 - Babaçu (amêndoa)</option>
-                    <option value="8.3">8.3 - Copaíba (óleo)</option>
-                    <option value="8.4">8.4 - Cumaru (amêndoa)</option>
-                    <option value="8.5">8.5 - Licuri (coquilho)</option>
-                    <option value="8.6">8.6 - Murumuru</option>
-                    <option value="8.7">8.7 - Oiticica (semente)</option>
-                    <option value="8.8">8.8 - Pequi (amêndoa)</option>
-                    <option value="8.9">8.9 - Tucum (amêndoa)</option>
-                    <option value="8.10">8.10 - Outros</option>
-
-                    <option value="9.1">9.1 - Pinheiro brasileiro (nó de pinho)</option>
-                    <option value="9.2">9.2 - Pinheiro brasileiro (árvores abatidas)</option>
-                    <option value="9.3">9.3 - Pinheiro brasileiro (madeira em tora)</option>
-
-                    <option value="10">10 - Tanantes</option>
-                    <option value="10.1">10.1 - Angico (casca)</option>
-                    <option value="10.2">10.2 - Barbatimão (casca)</option>
-                    <option value="10.3">10.3 - Outros</option>
-            </select>
-
-            <label>Ano</label>
-            <select>
-                <option>Selecione o ano</option>
-                <option>Todos os anos</option>
-                <option>2025</option>
-                <option>2024</option>
-                <option>2023</option>
-                <option>2022</option>
-                <option>2021</option>
-                <option>2020</option>
-                <option>2019</option>
-                <option>2018</option>
-                <option>2017</option>
-                <option>2016</option>
-                <option>2015</option>
-                <option>2014</option>
-                <option>2013</option>
-                <option>2012</option>
-                <option>2011</option>
-                <option>2010</option>
-                <option>2009</option>
-                <option>2008</option>
-                <option>2007</option>
-                <option>2006</option>
-                <option>2005</option>
-                <option>2004</option>
-                <option>2003</option>
-                <option>2002</option>
-                <option>2001</option>
-                <option>2000</option>
-                <option>1999</option>
-                <option>1998</option>
-                <option>1997</option>
-                <option>1996</option>
-                <option>1995</option>
-                <option>1994</option>
-                <option>1993</option>
-                <option>1992</option>
-                <option>1991</option>
-                <option>1990</option>
-                <option>1989</option>
-                <option>1988</option>
-                <option>1987</option>
-                <option>1986</option>
-            </select>
-
-            <label for="territorio-1">Nível territorial</label>
-<select id="territorio-1" name="territorio" class="seletor-territorio">
-    <option value="">Selecione o nível territorial</option>
-    <option value="BR">Brasil (BR)</option>
-    <option value="GR">Grande Região (GR)</option>
-    <option value="UF">Unidade da Federação (UF)</option>
-    <option value="ME">Mesorregião Geográfica (ME)</option>
-    <option value="MI">Microrregião Geográfica (MI)</option>
-    <option value="MU">Município (MU)</option>
-</select>
-
-<div class="subfiltros-territoriais" id="subfiltros-territorio-1" hidden></div>
-
-            <label for="variavel">Variável</label>
-            <select id="variavel" name="variavel">
-                <option value="">Selecione a variável</option>
-
-                <option value="quantidade">
-                    Quantidade produzida na extração vegetal
-                </option>
-
-                <option value="valor">
-                    Valor da produção na extração vegetal
-                </option>
-            </select>
-
-            <button class="botao-consultar">Consultar</button>
-
-        </div>
-        <!-- FILTROS DA TABELA 1 -->
-
-
-        <!-- FILTROS DA TABELA 2 -->
-        <div class="filtros tabela-filtros" id="filtros-tabela-2">
-
-            <h2>Filtros — Silvicultura</h2>
-
-
-            <label for="produto">Produto</label>
-            <select id="produto" name="produto">
-                    <option value="">Selecione o produto</option>
+                <select id="produto-1" multiple>
 
                     <option value="1">1 - Alimentícios</option>
                     <option value="1.1">1.1 - Açaí (fruto)</option>
@@ -430,153 +284,269 @@
                     <option value="10.1">10.1 - Angico (casca)</option>
                     <option value="10.2">10.2 - Barbatimão (casca)</option>
                     <option value="10.3">10.3 - Outros</option>
-            </select>
 
+                </select>
 
-            <label>Ano</label>
-            <select>
-                <option>Selecione o ano</option>
-                <option>Todos os anos</option>
-                <option>2025</option>
-                <option>2024</option>
-                <option>2023</option>
-                <option>2022</option>
-                <option>2021</option>
-                <option>2020</option>
-                <option>2019</option>
-                <option>2018</option>
-                <option>2017</option>
-                <option>2016</option>
-                <option>2015</option>
-                <option>2014</option>
-                <option>2013</option>
-                <option>2012</option>
-                <option>2011</option>
-                <option>2010</option>
-                <option>2009</option>
-                <option>2008</option>
-                <option>2007</option>
-                <option>2006</option>
-                <option>2005</option>
-                <option>2004</option>
-                <option>2003</option>
-                <option>2002</option>
-                <option>2001</option>
-                <option>2000</option>
-                <option>1999</option>
-                <option>1998</option>
-                <option>1997</option>
-                <option>1996</option>
-                <option>1995</option>
-                <option>1994</option>
-                <option>1993</option>
-                <option>1992</option>
-                <option>1991</option>
-                <option>1990</option>
-                <option>1989</option>
-                <option>1988</option>
-                <option>1987</option>
-                <option>1986</option>
-            </select>
+                <small>Selecione um ou vários produtos para a consulta.</small>
+            </div>
 
+            <!-- SELEÇÃO TEMPORAL -->
+            <div class="campo-filtro">
+                <label for="modo-temporal-1">Seleção temporal</label>
 
+                <select
+                    class="modo-temporal"
+                    id="modo-temporal-1"
+                    data-tabela="1"
+                >
+                    <option value="unico">Ano único</option>
+                    <option value="multiplos">Anos específicos</option>
+                    <option value="ultimos">Últimos anos</option>
+                    <option value="periodo">Período personalizado</option>
+                </select>
+            </div>
 
-            <label for="territorio-2">Nível territorial</label>
-<select id="territorio-2" name="territorio" class="seletor-territorio">
-    <option value="">Selecione o nível territorial</option>
-    <option value="BR">Brasil (BR)</option>
-    <option value="GR">Grande Região (GR)</option>
-    <option value="UF">Unidade da Federação (UF)</option>
-    <option value="ME">Mesorregião Geográfica (ME)</option>
-    <option value="MI">Microrregião Geográfica (MI)</option>
-    <option value="MU">Município (MU)</option>
-</select>
+            <div class="campo-filtro campo-largo">
+                <div class="campos-temporais" id="temporal-1"></div>
+            </div>
 
-<div class="subfiltros-territoriais" id="subfiltros-territorio-2" hidden></div>
+            <!-- TERRITÓRIO -->
+            <div class="campo-filtro">
+                <label for="territorio-1">Nível territorial</label>
 
-            <label for="variavel">Variável</label>
-            <select id="variavel" name="variavel">
-                <option value="">Selecione a variável</option>
+                <select
+                    id="territorio-1"
+                    class="seletor-territorio"
+                >
+                    <option value="">Selecione</option>
+                    <option value="BR">Brasil</option>
+                    <option value="GR">Grande Região</option>
+                    <option value="UF">Estado</option>
+                    <option value="ME">Mesorregião</option>
+                    <option value="MI">Microrregião</option>
+                    <option value="MU">Município</option>
+                </select>
+            </div>
 
-                <option value="quantidade">
-                    Quantidade produzida na silvicultura
-                </option>
+            <div class="campo-filtro campo-largo">
+                <div
+                    id="subfiltros-territorio-1"
+                    class="subfiltros-territoriais"
+                    hidden
+                ></div>
+            </div>
 
-                <option value="valor">
-                    Valor da produção da silvicultura
-                </option>
-            </select>
+            <!-- VARIÁVEL -->
+            <div class="campo-filtro">
+                <label for="variavel-1">Variável</label>
 
-            <button class="botao-consultar">Consultar</button>
+                <select id="variavel-1">
+                    <option value="">Selecione</option>
+                    <option value="quantidade">Quantidade produzida</option>
+                    <option value="valor">Valor da produção</option>
+                </select>
+            </div>
 
         </div>
 
-
-        <!-- FILTROS DA TABELA 3 -->
-        <div class="filtros tabela-filtros" id="filtros-tabela-3">
-
-            <h2>Filtros — Área</h2>
-
-            <label for="classificacao">Espécie florestal</label>
-            <select id="classificacao" name="classificacao">
-                <option value="">Selecione a espécie florestal</option>
-                <option value="total">Total</option>
-                <option value="acacia-negra">Acácia negra</option>
-                <option value="cedro-australiano">Cedro australiano</option>
-                <option value="eucalipto">Eucalipto</option>
-                <option value="mogno-africano">Mogno africano</option>
-                <option value="pinus">Pinus</option>
-                <option value="teca">Teca</option>
-                <option value="outras-especies">Outras espécies</option>
-            </select>
-
-            <label for="ano">Ano</label>
-            <select>
-                <option>Selecione o ano</option>
-                <option>Todos os anos</option>
-                <option>2025</option>
-                <option>2024</option>
-                <option>2023</option>
-                <option>2022</option>
-                <option>2021</option>
-                <option>2020</option>
-                <option>2019</option>
-                <option>2018</option>
-                <option>2017</option>
-                <option>2016</option>
-                <option>2015</option>
-                <option>2014</option>
-                <option>2013</option>
-            </select>
-
-            <label for="territorio-3">Nível territorial</label>
-<select id="territorio-3" name="territorio" class="seletor-territorio">
-    <option value="">Selecione o nível territorial</option>
-    <option value="BR">Brasil (BR)</option>
-    <option value="GR">Grande Região (GR)</option>
-    <option value="UF">Unidade da Federação (UF)</option>
-    <option value="ME">Mesorregião Geográfica (ME)</option>
-    <option value="MI">Microrregião Geográfica (MI)</option>
-    <option value="MU">Município (MU)</option>
-</select>
-
-<div class="subfiltros-territoriais" id="subfiltros-territorio-3" hidden></div>
-
-            <label for="variavel">Variável</label>
-            <select id="variavel" name="variavel">
-                <option value="">Selecione a variável</option>
-                <option value="quantidade">Área total existente em 31/12 dos efetivos da silvicultura</option>
-            </select>
-
-            <button class="botao-consultar">Consultar</button>
-
-        </div>
+        <button class="botao-consultar" type="button">
+            Consultar dados
+        </button>
 
     </div>
-<!-- área de infomação sobre cada tabela e seus respectivos filtros-->
 
 
-<!-- seção que exibirá os resultados-->
+    <!-- =====================================
+         TABELA 2 — SILVICULTURA
+    ====================================== -->
+
+    <div class="filtros tabela-filtros" id="filtros-tabela-2">
+
+        <h2>Filtros — Silvicultura</h2>
+
+        <div class="grade-filtros">
+
+            <!-- PRODUTOS -->
+            <div class="campo-filtro campo-largo">
+                <label for="produto-2">Produtos da silvicultura</label>
+
+                <select id="produto-2" multiple>
+
+                    <option value="carvao">Carvão vegetal</option>
+                    <option value="lenha">Lenha</option>
+                    <option value="madeira-tora">Madeira em tora</option>
+                    <option value="acacia-casca">Casca de acácia-negra</option>
+                    <option value="eucalipto-folhas">Folhas de eucalipto</option>
+                    <option value="resina">Resina</option>
+
+                </select>
+
+                <small>Selecione um ou vários produtos para a consulta.</small>
+            </div>
+
+            <!-- SELEÇÃO TEMPORAL -->
+            <div class="campo-filtro">
+                <label for="modo-temporal-2">Seleção temporal</label>
+
+                <select
+                    class="modo-temporal"
+                    id="modo-temporal-2"
+                    data-tabela="2"
+                >
+                    <option value="unico">Ano único</option>
+                    <option value="multiplos">Anos específicos</option>
+                    <option value="ultimos">Últimos anos</option>
+                    <option value="periodo">Período personalizado</option>
+                </select>
+            </div>
+
+            <div class="campo-filtro campo-largo">
+                <div class="campos-temporais" id="temporal-2"></div>
+            </div>
+
+            <!-- TERRITÓRIO -->
+            <div class="campo-filtro">
+                <label for="territorio-2">Nível territorial</label>
+
+                <select
+                    id="territorio-2"
+                    class="seletor-territorio"
+                >
+                    <option value="">Selecione</option>
+                    <option value="BR">Brasil</option>
+                    <option value="GR">Grande Região</option>
+                    <option value="UF">Estado</option>
+                    <option value="ME">Mesorregião</option>
+                    <option value="MI">Microrregião</option>
+                    <option value="MU">Município</option>
+                </select>
+            </div>
+
+            <div class="campo-filtro campo-largo">
+                <div
+                    id="subfiltros-territorio-2"
+                    class="subfiltros-territoriais"
+                    hidden
+                ></div>
+            </div>
+
+            <!-- VARIÁVEL -->
+            <div class="campo-filtro">
+                <label for="variavel-2">Variável</label>
+
+                <select id="variavel-2">
+                    <option value="">Selecione</option>
+                    <option value="quantidade">Quantidade produzida</option>
+                    <option value="valor">Valor da produção</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button class="botao-consultar" type="button">
+            Consultar dados
+        </button>
+
+    </div>
+
+
+    <!-- =====================================
+         TABELA 3 — ÁREA DE SILVICULTURA
+    ====================================== -->
+
+    <div class="filtros tabela-filtros" id="filtros-tabela-3">
+
+        <h2>Filtros — Área de silvicultura</h2>
+
+        <div class="grade-filtros">
+
+            <!-- ESPÉCIES -->
+            <div class="campo-filtro campo-largo">
+                <label for="produto-3">Espécies florestais</label>
+
+                <select id="produto-3" multiple>
+
+                    <option value="total">Total</option>
+                    <option value="acacia-negra">Acácia negra</option>
+                    <option value="cedro-australiano">Cedro australiano</option>
+                    <option value="eucalipto">Eucalipto</option>
+                    <option value="mogno-africano">Mogno africano</option>
+                    <option value="pinus">Pinus</option>
+                    <option value="teca">Teca</option>
+                    <option value="outras">Outras espécies</option>
+
+                </select>
+
+                <small>Selecione uma ou várias espécies florestais.</small>
+            </div>
+
+            <!-- SELEÇÃO TEMPORAL -->
+            <div class="campo-filtro">
+                <label for="modo-temporal-3">Seleção temporal</label>
+
+                <select
+                    class="modo-temporal"
+                    id="modo-temporal-3"
+                    data-tabela="3"
+                >
+                    <option value="unico">Ano único</option>
+                    <option value="multiplos">Anos específicos</option>
+                    <option value="ultimos">Últimos anos</option>
+                    <option value="periodo">Período personalizado</option>
+                </select>
+            </div>
+
+            <div class="campo-filtro campo-largo">
+                <div class="campos-temporais" id="temporal-3"></div>
+            </div>
+
+            <!-- TERRITÓRIO -->
+            <div class="campo-filtro">
+                <label for="territorio-3">Nível territorial</label>
+
+                <select
+                    id="territorio-3"
+                    class="seletor-territorio"
+                >
+                    <option value="">Selecione</option>
+                    <option value="BR">Brasil</option>
+                    <option value="GR">Grande Região</option>
+                    <option value="UF">Estado</option>
+                    <option value="ME">Mesorregião</option>
+                    <option value="MI">Microrregião</option>
+                    <option value="MU">Município</option>
+                </select>
+            </div>
+
+            <div class="campo-filtro campo-largo">
+                <div
+                    id="subfiltros-territorio-3"
+                    class="subfiltros-territoriais"
+                    hidden
+                ></div>
+            </div>
+
+            <!-- VARIÁVEL -->
+            <div class="campo-filtro">
+                <label for="variavel-3">Variável</label>
+
+                <select id="variavel-3">
+                    <option value="area">Área total existente em 31/12</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button class="botao-consultar" type="button">
+            Consultar dados
+        </button>
+
+    </div>
+
+</div>
+<!-- ÁREA ONDE OS FILTROS APARECEM -->
+
+<!-- seção que exibirá os resultados -->
 <section class="secao-resultados" id="resultados-pevs">
 
     <div class="resultados-cabecalho">
@@ -598,13 +568,13 @@
             <span class="material-symbols-outlined">database</span>
 
             <div>
-                <strong>Base demonstrativa</strong>
-                <p>Dados ilustrativos para visualização</p>
+                <strong>Base de dados oficial</strong>
+                <p>Dados provenientes do IBGE — SIDRA/PEVS</p>
             </div>
         </div>
     </div>
 
-    <!-- GRÁFICOS -->
+    <!-- GRÁFICO -->
     <div class="graficos-resultados">
 
         <!-- Gráfico principal -->
@@ -629,33 +599,8 @@
 
         </article>
 
-        <!-- Gráfico de distribuição -->
-        <article class="grafico-card grafico-secundario">
-
-            <div class="grafico-cabecalho">
-                <div class="grafico-icone">
-                    <span class="material-symbols-outlined">pie_chart</span>
-                </div>
-
-                <div class="grafico-descricao">
-                    <h3>Distribuição da produção</h3>
-                    <p>Participação por categoria</p>
-                </div>
-            </div>
-
-            <div class="canvas-grafico canvas-donut">
-                <canvas id="grafico-distribuicao"></canvas>
-            </div>
-
-            <div class="legenda-distribuicao">
-                <span><i class="legenda-madeira"></i> Madeira em tora</span>
-                <span><i class="legenda-carvao"></i> Carvão vegetal</span>
-                <span><i class="legenda-lenha"></i> Lenha</span>
-            </div>
-
-        </article>
-
     </div>
+    <!-- GRÁFICO -->
 
     <!-- TABELA -->
     <article class="tabela-resultados-card">
@@ -708,16 +653,19 @@
         </div>
 
     </article>
+    <!-- TABELA -->
 
 </section>
+<!-- seção que exibirá os resultados-->
 
 
 
 <!-- link dos JAVA SCRIPTS-->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<script src="consultar.js"></script>
-<script src="territorios.js"></script>
-<script src="graficos.js"></script>
+<script src="/js/consultar.js"></script>
+<script src="/js/territorios.js"></script>
+<script src="/js/graficos.js"></script>
+<script src="/js/selecao-default.js"></script>
 
     
 </body>

@@ -1,3 +1,4 @@
+
 @import url("/assets/fontes/fontes.css");
 @import url("/assets/variaveis/cores.css");
 
@@ -8,7 +9,6 @@
     background-color: var(--azul-claro);
     height: 45px;
     width: 100%;
-
 }
 
 .menu{
@@ -20,7 +20,6 @@
     font-family: var(--titulo1);
     font-weight: 600;
     text-transform: uppercase;
-
 }
 
 .menu a{
@@ -47,3 +46,32 @@
     width: 100%;
 }
 
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    .silvicultura .menu {
+        height: auto;
+        min-height: 45px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+        padding: 10px 15px;
+        box-sizing: border-box;
+    }
+
+    .menu {
+        margin-right: 0;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .silvicultura .menu {
+        gap: 10px 14px;
+        padding: 10px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+}

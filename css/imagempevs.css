@@ -1,14 +1,40 @@
 @import url("/assets/fontes/fontes.css");
 @import url("/assets/variaveis/cores.css");
 
-
-body{
+body {
     background-color: rgb(250, 250, 250);
 }
 
-
-.principal .pevsrepresentacao{
+.principal .pevsrepresentacao {
     margin-top: 20px;
     width: 100%;
     height: 100%;
+}
+
+/* RESPONSIVIDADE */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .principal .pevsrepresentacao {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    .principal .pevsrepresentacao {
+        width: 100%;
+        height: auto;
+        margin-top: 15px;
+    }
+}
+
+/* Celulares menores */
+@media (max-width: 380px) {
+    .principal .pevsrepresentacao {
+        width: 100%;
+        height: auto;
+        margin-top: 10px;
+    }
 }

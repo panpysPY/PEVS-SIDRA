@@ -1,3 +1,4 @@
+
 /* tags gerais*/
 
 .serie-historica {
@@ -26,7 +27,6 @@
     letter-spacing: 2px;
 }
 
-
 .serie-cabecalho h2 {
     margin: 18px 0 12px;
 
@@ -38,7 +38,6 @@
 
     line-height: 1.2;
 }
-
 
 /* Descrição */
 
@@ -54,6 +53,7 @@
 }
 
 /* ÁREA DOS CARDS */
+
 .bloquinhos {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -64,8 +64,8 @@
     box-sizing: border-box;
 }
 
-
 /* propriedades dos cards */
+
 .bloquinhos .cartas {
     --cor-card: var(--azul-medio);
     display: flex;
@@ -86,7 +86,6 @@
                 box-shadow 0.25s ease;
 }
 
-
 /* definição das cores */
 
 .bloquinhos .municipios {
@@ -101,7 +100,6 @@
     --cor-card: var(--laranja);
 }
 
-
 /* hover */
 
 .bloquinhos .cartas:hover {
@@ -110,14 +108,12 @@
     box-shadow: 0 14px 30px rgba(19, 39, 77, 0.11);
 }
 
-
 /* cabeçalho do card */
 
 .bloquinhos .logo {
     display: flex;
     align-items: center;
     justify-content: space-between;
-
 }
 
 /* icons */
@@ -135,6 +131,7 @@
 }
 
 /* título dos cards */
+
 .bloquinhos .cartas h3 {
     margin: 0 0 13px;
     color: var(--azul-escuro);
@@ -146,6 +143,7 @@
 }
 
 /* texto dos cards */
+
 .bloquinhos .cartas p {
     margin: 0;
     color: var(--cinza-escuro);
@@ -155,7 +153,7 @@
 }
 
 /* =========================================
-   resposividade
+   RESPONSIVIDADE ORIGINAL
 ========================================= */
 
 @media (max-width: 900px) {
@@ -174,5 +172,30 @@
     .bloquinhos .cartas {
         min-height: auto;
         padding: 25px;
+    }
+}
+
+/* AJUSTE COMPLEMENTAR PARA CELULARES PEQUENOS */
+
+@media (max-width: 380px) {
+    .serie-historica {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .serie-etiqueta {
+        font-size: 18px;
+    }
+
+    .serie-cabecalho p {
+        font-size: 16px;
+    }
+
+    .bloquinhos {
+        padding: 0 10px;
+    }
+
+    .bloquinhos .cartas {
+        padding: 20px;
     }
 }
